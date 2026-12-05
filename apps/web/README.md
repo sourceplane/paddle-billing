@@ -2,7 +2,7 @@
 
 A subscription site from Paddle's
 [Next.js starter kit](https://github.com/PaddleHQ/paddle-nextjs-starter-kit)
-(Apache-2.0, see `LICENSE`; its demo is https://paddle-billing.vercel.app/),
+(Apache-2.0, see `LICENSE`),
 running on Cloudflare Workers + Static Assets:
 
 - A three-tier pricing page (`/`) localized for 200+ markets by Paddle.js,

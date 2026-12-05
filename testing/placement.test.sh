@@ -157,8 +157,8 @@ for comp_path in ("apps/web", "infra/terraform/supabase", "infra/db-migrate"):
             bad(f"{comp_path} {k} resolves from {ref} — not the product's workspace and project")
 
 # The upstream template's own identity survives the rename.
-if "https://paddle-billing.vercel.app/" not in (tree / "apps/web/README.md").read_text():
-    bad("the app README's link to the upstream demo was renamed")
+if "https://github.com/PaddleHQ/paddle-nextjs-starter-kit" not in (tree / "apps/web/README.md").read_text():
+    bad("the app README's link to the upstream template was renamed")
 if f'"{repo}-web-${{ORUN_ENVIRONMENT}}"' not in (tree / "apps/web/component.yaml").read_text():
     bad("the deploy pushes the service-role secret to a Worker not named for the product")
 
